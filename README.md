@@ -9,7 +9,7 @@
 
 ## Meu currículo ➡️ [Clique aqui para visualizar meu currículo](Elano-Santos-Front-End.pdf.pdf)
 
-## Meu portfólio: https://portifolio-sooty-mu-35.vercel.app/
+## Meu portfólio: https://portfolio-eight-olive-x26y55qeor.vercel.app/
 
 # 🛠 Tecnologias que estou aprendendo
 - HTML
