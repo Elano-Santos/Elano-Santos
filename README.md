@@ -7,7 +7,7 @@
 🚀 Buscando minha primeira oportunidade como desenvolvedor
 #
 
-## Meu currículo ➡️ [Clique aqui para visualizar meu currículo](curriculo_Elano_Santos.pdf)
+## Meu currículo ➡️ [Clique aqui para visualizar meu currículo](Elano-Santos-Front-End.pdf.pdf)
 
 ## Meu portfólio: https://portifolio-sooty-mu-35.vercel.app/
 
@@ -19,4 +19,4 @@
 - Angular
 
 ## 📌 Objetivo
-Conseguir minha primeira oportunidade como desenvolvedor front-end e trabalhar remotamente.
+Conseguir minha primeira oportunidade como desenvolvedor e trabalhar na área.
